@@ -1,0 +1,95 @@
+{
+    "data": [
+        {
+        
+        "dishes": [
+             {
+    "id": 1,
+    "image": "./dinner1.jpeg",
+    "title": "Grilled Sandwich",
+    "category": "Fast Food",
+    "price":"149"
+  },
+  {
+    "id": 2,
+    "image": "./dinner2.png",
+    "title": "Pasta Roll",
+    "category": "Italian",
+    "price":"199"
+
+  },
+  {
+    "id": 3,
+    "image": "./breakfast1.png",
+    "title": "Pancakes",
+    "category": "Breakfast",
+    "price":"169"
+  },
+  {
+    "id": 4,
+    "image": "./dinner3.png",
+    "title": "Paneer Tikka",
+    "category": "Indian",
+    "price":"259"
+  },
+  {
+    "id": 5,
+    "image": "./lunch1.png",
+    "title": "Nutella Crunch",
+    "category": "Dessert",
+    "price":"199"
+  },
+  {
+    "id": 6,
+    "image": "./dinner4.png",
+    "title": "Classic Burger",
+    "category": "Fast Food",
+    "price":"99"
+  },
+  {
+    "id": 7,
+    "image": "./dinner5.png",
+    "title": "Creamy Pasta",
+    "category": "Italian",
+    "price":"279"
+  },
+  {
+    "id": 8,
+    "image": "./dinner6.png",
+    "title": "Veg Momos",
+    "category": "Snacks",
+    "price":"179"
+  }
+        ],
+        
+        "navbarLinks": [
+            {
+                "id": 1,
+                "title": "HOME",
+                "link": "heroSection"
+            },
+            {
+                "id": 2,
+                "title": "ABOUT US",
+                "link": "about"
+            },
+            {
+                "id": 3,
+                "title": "SERVICES",
+                "link": "qualities"
+            },
+            {
+                "id": 4,
+                "title": "REVIEWS",
+                "link": "reviews"
+            },
+            {
+                "id": 5,
+                "title": "RESERVATION",
+                "link": "reservation"
+            }
+        ]
+    
+    } 
+    ]
+}
