@@ -8,7 +8,7 @@ const Admin = () => {
   const fetchReservations = async () => {
     try {
       const { data } = await axios.get(
-        "http://localhost:4000/api/v1/reservation/all"
+        `${import.meta.env.VITE_BACKEND_URL}/api/v1/reservation/all`
       );
 
       setReservations(data.reservations);
@@ -25,7 +25,7 @@ const Admin = () => {
   const handleDelete = async (id) => {
     try {
       await axios.delete(
-        `http://localhost:4000/api/v1/reservation/delete/${id}`
+        `${import.meta.env.VITE_BACKEND_URL}/api/v1/reservation/delete/${id}`
       );
 
       // REMOVE FROM UI INSTANTLY
